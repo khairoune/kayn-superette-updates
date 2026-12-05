@@ -1,8 +1,8 @@
 {
- "version": "0.2.3",
- "file": "kayn-superette-0.2.3.zip",
- "sha256": "8135672a3c33765c3ca028f13f9ae6ee18cdb6e0c9cb6db9c6d2d62a4249b581",
- "size": 233944,
- "date": "2026-12-05T09:18:32.922Z",
- "notes": "Pourquoi cette mise à jour : ajout de photos aux produits (depuis la fiche, réduites automatiquement) et grille de caisse avec photos et onglets par catégorie : un clic ajoute le produit au panier."
+ "version": "0.2.4",
+ "file": "kayn-superette-0.2.4.zip",
+ "sha256": "d3a48e96984793e23109620216106385d257235bec8758d513959501af279e95",
+ "size": 236023,
+ "date": "2026-12-05T11:10:36.354Z",
+ "notes": "Pourquoi cette mise à jour : caisse plus lisible — total en grand, boutons d'action à droite, grille des produits par famille avec photos."
 }
