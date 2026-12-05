@@ -1,8 +1,8 @@
 {
- "version": "0.2.5",
- "file": "kayn-superette-0.2.5.zip",
- "sha256": "879f5be1558200a17eaacbf1e9b30b0515fe6324321c7efae707492a2b434b2b",
- "size": 251434,
- "date": "2026-12-05T11:31:56.006Z",
- "notes": "Pourquoi cette mise à jour : écrans Produits, Clients, Ventes et sessions de caisse refondus (bandeaux de chiffres, boutons colorés, filtre par période) ; nouveaux écrans Achats et Fournisseurs (entrées de stock, dettes et règlements fournisseurs)."
+ "version": "0.2.6",
+ "file": "kayn-superette-0.2.6.zip",
+ "sha256": "381c260ba8def37830bfed27d1e521e42099cc1877b7c10f0b66ce34e1cf3ee3",
+ "size": 254853,
+ "date": "2026-12-05T11:39:18.391Z",
+ "notes": "Pourquoi cette mise à jour : annulation d'un achat fournisseur (avec motif, retour du stock et du versement en caisse) ; fiches fournisseurs modifiables et désactivables quand la dette est réglée."
 }
