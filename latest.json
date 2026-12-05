@@ -1,8 +1,8 @@
 {
- "version": "0.2.2",
- "file": "kayn-superette-0.2.2.zip",
- "sha256": "a9706a8f6e9e3a806817adeba032a9c3bb66bad0817ec5dd49e325258dfaa042",
- "size": 229122,
- "date": "2026-12-05T07:46:58.934Z",
- "notes": "Pourquoi cette mise à jour : installation automatique dès qu'aucune caisse n'est ouverte ; mise à jour sans Internet par clé USB (Système) ; produits de base chargés à l'installation et suppression de produit (refusée si déjà vendu, sinon désactiver)."
+ "version": "0.2.3",
+ "file": "kayn-superette-0.2.3.zip",
+ "sha256": "8135672a3c33765c3ca028f13f9ae6ee18cdb6e0c9cb6db9c6d2d62a4249b581",
+ "size": 233944,
+ "date": "2026-12-05T09:18:32.922Z",
+ "notes": "Pourquoi cette mise à jour : ajout de photos aux produits (depuis la fiche, réduites automatiquement) et grille de caisse avec photos et onglets par catégorie : un clic ajoute le produit au panier."
 }
