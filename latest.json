@@ -1,8 +1,8 @@
 {
- "version": "0.2.1",
- "file": "kayn-superette-0.2.1.zip",
- "sha256": "7b85f9be0a54838cbfffb37e0c4804410a53ba924d659babbe34c3226b4fceb2",
- "size": 224434,
- "date": "2026-12-05T07:30:32.739Z",
- "notes": "Pourquoi cette mise à jour : ajout de l'import des produits (fichier CSV, simulation avant import) avec un modèle de produits de base, et correction de la vérification des ports PostgreSQL à l'installation."
+ "version": "0.2.2",
+ "file": "kayn-superette-0.2.2.zip",
+ "sha256": "a9706a8f6e9e3a806817adeba032a9c3bb66bad0817ec5dd49e325258dfaa042",
+ "size": 229122,
+ "date": "2026-12-05T07:46:58.934Z",
+ "notes": "Pourquoi cette mise à jour : installation automatique dès qu'aucune caisse n'est ouverte ; mise à jour sans Internet par clé USB (Système) ; produits de base chargés à l'installation et suppression de produit (refusée si déjà vendu, sinon désactiver)."
 }
