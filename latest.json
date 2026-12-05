@@ -1,8 +1,8 @@
 {
- "version": "0.2.4",
- "file": "kayn-superette-0.2.4.zip",
- "sha256": "d3a48e96984793e23109620216106385d257235bec8758d513959501af279e95",
- "size": 236023,
- "date": "2026-12-05T11:10:36.354Z",
- "notes": "Pourquoi cette mise à jour : caisse plus lisible — total en grand, boutons d'action à droite, grille des produits par famille avec photos."
+ "version": "0.2.5",
+ "file": "kayn-superette-0.2.5.zip",
+ "sha256": "879f5be1558200a17eaacbf1e9b30b0515fe6324321c7efae707492a2b434b2b",
+ "size": 251434,
+ "date": "2026-12-05T11:31:56.006Z",
+ "notes": "Pourquoi cette mise à jour : écrans Produits, Clients, Ventes et sessions de caisse refondus (bandeaux de chiffres, boutons colorés, filtre par période) ; nouveaux écrans Achats et Fournisseurs (entrées de stock, dettes et règlements fournisseurs)."
 }
