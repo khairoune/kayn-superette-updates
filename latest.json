@@ -1,8 +1,8 @@
 {
- "version": "0.2.8",
- "file": "kayn-superette-0.2.8.zip",
- "sha256": "2ad2b631993b2628b1b8461bbfc17ce2d16cd735455feac5667e799ec9f740a6",
- "size": 264188,
- "date": "2026-12-06T07:22:45.511Z",
- "notes": "Pourquoi cette mise à jour : boutons plus grands et barre latérale plus lisible, horloge et tuiles plus grandes à la caisse, et retrait du nom « KAYN Supérette » de l'interface (il ne reste que KAYN)."
+ "version": "0.2.9",
+ "file": "kayn-superette-0.2.9.zip",
+ "sha256": "9a2bfd5338413b7edfdad2aa17c2e6f6946cbe010df12be37ee315984b385795",
+ "size": 265204,
+ "date": "2026-12-06T08:02:15.817Z",
+ "notes": "Pourquoi cette mise à jour : Utilisateurs, Réglages et Système sont regroupés derrière un seul bouton « Réglages » (plus simple à trouver) ; chaque page reste visible selon les droits de la personne."
 }
