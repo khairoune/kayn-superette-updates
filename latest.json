@@ -1,8 +1,8 @@
 {
- "version": "0.2.7",
- "file": "kayn-superette-0.2.7.zip",
- "sha256": "713994fe381a599841f91f520fa8a8fd1b73390034be0c2c94315298683258ee",
- "size": 263372,
- "date": "2026-12-06T06:33:52.783Z",
- "notes": "Pourquoi cette mise à jour : connexion rapide par code PIN pour chaque caissier et pour le gérant (plus besoin de taper le mot de passe à chaque session), verrou après 5 codes faux, et caisse ouverte en plein écran au démarrage du PC."
+ "version": "0.2.8",
+ "file": "kayn-superette-0.2.8.zip",
+ "sha256": "2ad2b631993b2628b1b8461bbfc17ce2d16cd735455feac5667e799ec9f740a6",
+ "size": 264188,
+ "date": "2026-12-06T07:22:45.511Z",
+ "notes": "Pourquoi cette mise à jour : boutons plus grands et barre latérale plus lisible, horloge et tuiles plus grandes à la caisse, et retrait du nom « KAYN Supérette » de l'interface (il ne reste que KAYN)."
 }
