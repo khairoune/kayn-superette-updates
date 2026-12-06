@@ -1,8 +1,8 @@
 {
- "version": "0.2.9",
- "file": "kayn-superette-0.2.9.zip",
- "sha256": "9a2bfd5338413b7edfdad2aa17c2e6f6946cbe010df12be37ee315984b385795",
- "size": 265204,
- "date": "2026-12-06T08:02:15.817Z",
- "notes": "Pourquoi cette mise à jour : Utilisateurs, Réglages et Système sont regroupés derrière un seul bouton « Réglages » (plus simple à trouver) ; chaque page reste visible selon les droits de la personne."
+ "version": "0.2.10",
+ "file": "kayn-superette-0.2.10.zip",
+ "sha256": "8218c575eb12e96188fb24964e0e2b743fbbe36b30a9575325c58bff1ca536e1",
+ "size": 273167,
+ "date": "2026-12-06T08:39:01.520Z",
+ "notes": "Pourquoi cette mise à jour : la caisse a maintenant les boutons de l'écran Comptoir de référence. Pause met une vente en attente sur le serveur et Reprendre la retrouve (même depuis un autre poste) ; Retour rend une partie d'une vente de la session ; Perte enregistre une casse ou un produit périmé dans le stock ; Imprimer réimprime la dernière vente ; choix A4 ou ticket 80 mm ; Liste client et bloc Versement / Reste / Nouveau solde."
 }
