@@ -1,8 +1,8 @@
 {
- "version": "0.2.15",
- "file": "kayn-superette-0.2.15.zip",
- "sha256": "2f12cc61abd07a46738d9d65e0d5919d8ca91343568748b477cd88853eaf9292",
+ "version": "0.2.16",
+ "file": "kayn-superette-0.2.16.zip",
+ "sha256": "c362086401072e8ca4894f777a3ee22884b956ca6ad2d78dc9906e184fead0cd",
  "size": 283818,
- "date": "2026-12-07T16:42:34.447Z",
- "notes": "Pourquoi cette mise à jour : l'installateur s'ouvre en français correct (accents) et la caisse en plein écran s'affiche juste après l'installation, sans attendre le redémarrage. Aucune donnée modifiée."
+ "date": "2026-12-07T16:59:13.885Z",
+ "notes": "Pourquoi cette mise à jour : sur un poste de caisse, le serveur du magasin se trouve tout seul sur le réseau (plus besoin de taper l'adresse) ; les accents de l'installateur s'affichent correctement. Aucune donnée modifiée."
 }
