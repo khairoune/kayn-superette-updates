@@ -1,8 +1,8 @@
 {
- "version": "0.2.11",
- "file": "kayn-superette-0.2.11.zip",
- "sha256": "71c09e5e5d71b66bf4bcf70977bd6a1c1b907bf82ea813f15ba1adaa2ae965b6",
- "size": 281062,
- "date": "2026-12-07T07:33:14.131Z",
- "notes": "Pourquoi cette mise à jour : la caisse affiche l'adresse du serveur à utiliser sur les autres postes (kayn-superette.local ou IP), la liste des postes connectés, et l'identification du site (carte réseau) pour l'assistance à distance."
+ "version": "0.2.12",
+ "file": "kayn-superette-0.2.12.zip",
+ "sha256": "42ea520c3d53a29c7aa9aa23e428a4b90b532b43ca78185fa611c401670d4fba",
+ "size": 283018,
+ "date": "2026-12-07T08:56:11.044Z",
+ "notes": "Pourquoi cette mise à jour : les adresses proposées aux autres PC ne contiennent plus l'adresse de secours 169.254 et l'adresse IP passe avant le nom réseau ; chaque poste peut recevoir un nom (Caisse 1, Bureau…) visible dans la liste des postes connectés."
 }
