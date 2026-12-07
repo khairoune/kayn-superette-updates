@@ -1,8 +1,8 @@
 {
- "version": "0.2.14",
- "file": "kayn-superette-0.2.14.zip",
- "sha256": "1c5093efa666731a0926c26a1881b3f84b6161e34d967b8821c22cd881c8d7f1",
+ "version": "0.2.15",
+ "file": "kayn-superette-0.2.15.zip",
+ "sha256": "2f12cc61abd07a46738d9d65e0d5919d8ca91343568748b477cd88853eaf9292",
  "size": 283818,
- "date": "2026-12-07T16:07:12.018Z",
- "notes": "Pourquoi cette mise à jour : le bandeau serveur passe dans la barre latérale (entre les pages et les langues) ; bouton Plein écran (touche F11) ; la ligne KAYN du bas du reçu est retirée. Aucune donnée modifiée."
+ "date": "2026-12-07T16:42:34.447Z",
+ "notes": "Pourquoi cette mise à jour : l'installateur s'ouvre en français correct (accents) et la caisse en plein écran s'affiche juste après l'installation, sans attendre le redémarrage. Aucune donnée modifiée."
 }
