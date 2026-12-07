@@ -1,8 +1,8 @@
 {
- "version": "0.2.13",
- "file": "kayn-superette-0.2.13.zip",
- "sha256": "b071d14c5cfb28f52fde39be80c8ab5bdcdb796894f4b4cdcb4f8f673882a964",
- "size": 283016,
- "date": "2026-12-07T12:21:13.147Z",
- "notes": "Pourquoi cette mise à jour : le Setup.exe propose le choix « Serveur » ou « Poste de caisse » (poste de caisse : ouverture de la caisse en plein écran, sans réinstaller le serveur). Aucune donnée modifiée."
+ "version": "0.2.14",
+ "file": "kayn-superette-0.2.14.zip",
+ "sha256": "1c5093efa666731a0926c26a1881b3f84b6161e34d967b8821c22cd881c8d7f1",
+ "size": 283818,
+ "date": "2026-12-07T16:07:12.018Z",
+ "notes": "Pourquoi cette mise à jour : le bandeau serveur passe dans la barre latérale (entre les pages et les langues) ; bouton Plein écran (touche F11) ; la ligne KAYN du bas du reçu est retirée. Aucune donnée modifiée."
 }
