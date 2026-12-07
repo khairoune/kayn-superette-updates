@@ -1,8 +1,8 @@
 {
- "version": "0.2.12",
- "file": "kayn-superette-0.2.12.zip",
- "sha256": "42ea520c3d53a29c7aa9aa23e428a4b90b532b43ca78185fa611c401670d4fba",
- "size": 283018,
- "date": "2026-12-07T08:56:11.044Z",
- "notes": "Pourquoi cette mise à jour : les adresses proposées aux autres PC ne contiennent plus l'adresse de secours 169.254 et l'adresse IP passe avant le nom réseau ; chaque poste peut recevoir un nom (Caisse 1, Bureau…) visible dans la liste des postes connectés."
+ "version": "0.2.13",
+ "file": "kayn-superette-0.2.13.zip",
+ "sha256": "b071d14c5cfb28f52fde39be80c8ab5bdcdb796894f4b4cdcb4f8f673882a964",
+ "size": 283016,
+ "date": "2026-12-07T12:21:13.147Z",
+ "notes": "Pourquoi cette mise à jour : le Setup.exe propose le choix « Serveur » ou « Poste de caisse » (poste de caisse : ouverture de la caisse en plein écran, sans réinstaller le serveur). Aucune donnée modifiée."
 }
