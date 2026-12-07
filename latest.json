@@ -1,8 +1,8 @@
 {
- "version": "0.2.10",
- "file": "kayn-superette-0.2.10.zip",
- "sha256": "8218c575eb12e96188fb24964e0e2b743fbbe36b30a9575325c58bff1ca536e1",
- "size": 273167,
- "date": "2026-12-06T08:39:01.520Z",
- "notes": "Pourquoi cette mise à jour : la caisse a maintenant les boutons de l'écran Comptoir de référence. Pause met une vente en attente sur le serveur et Reprendre la retrouve (même depuis un autre poste) ; Retour rend une partie d'une vente de la session ; Perte enregistre une casse ou un produit périmé dans le stock ; Imprimer réimprime la dernière vente ; choix A4 ou ticket 80 mm ; Liste client et bloc Versement / Reste / Nouveau solde."
+ "version": "0.2.11",
+ "file": "kayn-superette-0.2.11.zip",
+ "sha256": "71c09e5e5d71b66bf4bcf70977bd6a1c1b907bf82ea813f15ba1adaa2ae965b6",
+ "size": 281062,
+ "date": "2026-12-07T07:33:14.131Z",
+ "notes": "Pourquoi cette mise à jour : la caisse affiche l'adresse du serveur à utiliser sur les autres postes (kayn-superette.local ou IP), la liste des postes connectés, et l'identification du site (carte réseau) pour l'assistance à distance."
 }
