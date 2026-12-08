@@ -1,8 +1,8 @@
 {
- "version": "0.2.17",
- "file": "kayn-superette-0.2.17.zip",
- "sha256": "1805600be02476f5ccda7ab8f1427754ff445725567778e18f88c41227ae8d57",
- "size": 323322,
- "date": "2026-12-08T07:57:08.018Z",
- "notes": "Pourquoi cette mise à jour : les caisses trouvent mieux le serveur (nom kayn-superette.local annoncé, QR code pour les téléphones). Si le serveur se coupe : bandeau rouge et reconnexion automatique. Nouveau bouton « Assistance » : le diagnostic du PC part chez KAYN Services (et tout seul après une panne)."
+ "version": "0.2.18",
+ "file": "kayn-superette-0.2.18.zip",
+ "sha256": "ec9981384b3b50bedadf89ad3ee38b8bb0d25a7166b614bab9a2f9fcc5ab833d",
+ "size": 323657,
+ "date": "2026-12-08T09:43:08.912Z",
+ "notes": "Pourquoi cette mise à jour : l'adresse du réseau local du magasin s'affiche maintenant en premier, avant une adresse de VPN (Tailscale…) que les autres PC ne peuvent pas joindre."
 }
