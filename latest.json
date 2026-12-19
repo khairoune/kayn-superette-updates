@@ -1,8 +1,8 @@
 {
- "version": "0.2.18",
- "file": "kayn-superette-0.2.18.zip",
- "sha256": "ec9981384b3b50bedadf89ad3ee38b8bb0d25a7166b614bab9a2f9fcc5ab833d",
- "size": 323657,
- "date": "2026-12-08T09:43:08.912Z",
- "notes": "Pourquoi cette mise à jour : l'adresse du réseau local du magasin s'affiche maintenant en premier, avant une adresse de VPN (Tailscale…) que les autres PC ne peuvent pas joindre."
+ "version": "0.2.19",
+ "file": "kayn-superette-0.2.19.zip",
+ "sha256": "5a36b6a97ca1c5e60d7e55e8bdb86a0d925679be92cd1480e81047a4b0da4624",
+ "size": 331474,
+ "date": "2026-12-19T14:30:17.799Z",
+ "notes": "Pourquoi cette mise à jour : pour vous prévenir à temps. Une cloche affiche les produits qui périment dans les 10 prochains jours, les produits déjà périmés et les produits en stock bas (seuil réglable). À la caisse, un message prévient si le produit scanné a un lot périmé en stock."
 }
