@@ -1,8 +1,8 @@
 {
- "version": "0.2.20",
- "file": "kayn-superette-0.2.20.zip",
- "sha256": "a6a2e07f36cf6f9e76e1ecc4652fa999bc00c1fe4c71c7fe8b4876e36f4e2707",
- "size": 467259,
- "date": "2026-12-19T16:13:04.022Z",
- "notes": "Pourquoi cette mise à jour : pour mieux gérer le stock et surveiller la caisse. Nouveau : liste des produits à commander par fournisseur, à envoyer sur WhatsApp en un clic ; liste des produits qui ne se vendent plus ; inventaire au téléphone (douchette, clavier ou photo du code-barres) avec correction du stock ; contrôle de la caisse par caissier (annulations, retours, remises, sorties, écarts) ; rapport du soir envoyé dans votre groupe Telegram."
+ "version": "0.2.21",
+ "file": "kayn-superette-0.2.21.zip",
+ "sha256": "27dd98449a74b8b6f10e6f4ea215e0c71ad587e4b71a9a022a4ea9153ee013fd",
+ "size": 485023,
+ "date": "2026-12-19T21:12:01.793Z",
+ "notes": "Pourquoi cette mise à jour : votre logiciel reçoit maintenant le catalogue vérifié de KAYN — des milliers de vrais produits vendus en Algérie, avec leur code-barres et leur photo. Ils arrivent dans Produits → « À mettre en prix » : vous tapez le prix de ceux que vous avez en rayon et ils sont aussitôt vendables. Rien n'est vendu sans prix, vos produits ne sont jamais modifiés, et la vente ne dépend jamais d'Internet."
 }
