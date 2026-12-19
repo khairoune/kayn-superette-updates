@@ -1,8 +1,8 @@
 {
- "version": "0.2.19",
- "file": "kayn-superette-0.2.19.zip",
- "sha256": "5a36b6a97ca1c5e60d7e55e8bdb86a0d925679be92cd1480e81047a4b0da4624",
- "size": 331474,
- "date": "2026-12-19T14:30:17.799Z",
- "notes": "Pourquoi cette mise à jour : pour vous prévenir à temps. Une cloche affiche les produits qui périment dans les 10 prochains jours, les produits déjà périmés et les produits en stock bas (seuil réglable). À la caisse, un message prévient si le produit scanné a un lot périmé en stock."
+ "version": "0.2.20",
+ "file": "kayn-superette-0.2.20.zip",
+ "sha256": "a6a2e07f36cf6f9e76e1ecc4652fa999bc00c1fe4c71c7fe8b4876e36f4e2707",
+ "size": 467259,
+ "date": "2026-12-19T16:13:04.022Z",
+ "notes": "Pourquoi cette mise à jour : pour mieux gérer le stock et surveiller la caisse. Nouveau : liste des produits à commander par fournisseur, à envoyer sur WhatsApp en un clic ; liste des produits qui ne se vendent plus ; inventaire au téléphone (douchette, clavier ou photo du code-barres) avec correction du stock ; contrôle de la caisse par caissier (annulations, retours, remises, sorties, écarts) ; rapport du soir envoyé dans votre groupe Telegram."
 }
