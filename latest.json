@@ -1,8 +1,8 @@
 {
- "version": "0.2.31",
- "file": "kayn-superette-0.2.31.zip",
- "sha256": "20378e3703d9838cca95e2a1d4884dfbd3367e8cef65e2800648807bfb0023a7",
- "size": 545655,
- "date": "2026-12-20T16:14:13.672Z",
- "notes": "Pourquoi cette mise à jour : les magasins vendent des produits pesés et des produits sans code-barres (pain, légumes, viande, vrac). KAYN lit maintenant les étiquettes de toutes les balances vendues en Algérie (réglage par marque et test d'une étiquette), et propose une liste prête de 66 produits sans code-barres, vendus par gros boutons à icône ou par un code court tapé (ex. 101 = pain), sans jamais créer de doublon."
+ "version": "0.2.32",
+ "file": "kayn-superette-0.2.32.zip",
+ "sha256": "3d4d3947879821e3d99b52fc0fe77d86d4c822689625f66a6603ef8166d719ae",
+ "size": 546381,
+ "date": "2026-12-20T17:37:41.852Z",
+ "notes": "Pourquoi cette mise à jour : à EL BARAKA, la case Crédit de l'encaissement était grisée sans explication (un crédit doit être noté sur un client). Elle devient un bouton « Choisir le client » : on choisit le client et on revient directement à l'encaissement."
 }
