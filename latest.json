@@ -1,8 +1,8 @@
 {
- "version": "0.2.22",
- "file": "kayn-superette-0.2.22.zip",
- "sha256": "5ef2ed510522e1b4c84f823e72245cfbc40619a46d8de0e5bfd08a478dd632d6",
- "size": 497825,
- "date": "2026-12-20T10:37:49.897Z",
- "notes": "Pourquoi cette mise à jour : les produits vendus en Algérie arrivent avec un prix estimé et se mettent en vente avec leur stock de départ ; codes-barres en majuscules ; réception par scan ou par nom ; boutons « + » pour créer fournisseur, produit et client sur place ; bouton Inventaire dans Stock ; fin de la page noire d'Edge en plein écran ; fenêtres corrigées sur téléphone."
+ "version": "0.2.23",
+ "file": "kayn-superette-0.2.23.zip",
+ "sha256": "a4319b53fd14453f67cc8b7cd657bfe1448a696d84f007fb0decb2d7119dd765",
+ "size": 502418,
+ "date": "2026-12-20T11:21:35.330Z",
+ "notes": "Pourquoi cette mise à jour : tous les produits vendus en Algérie (≈ 43 000) arrivent avec leur prix estimé, dans une liste compacte où il suffit de taper le stock ; codes-barres toujours en chiffres même avec une douchette sur clavier français ; impression du ticket directe sur l'imprimante en mode caisse et bouton Imprimer toujours actif ; menu simplifié (Inventaire dans la page Stock)."
 }
