@@ -1,8 +1,8 @@
 {
- "version": "0.2.26",
- "file": "kayn-superette-0.2.26.zip",
- "sha256": "b6d7ebc6af98876ae63f378280551d8209d502a9850b29145c5d41fa597088cc",
- "size": 511139,
- "date": "2026-12-20T12:31:24.337Z",
- "notes": "Pourquoi cette mise à jour : un bouton met en vente tous les produits vendus en Algérie au prix estimé (stock 0, à corriger ensuite), et la caisse reste rapide même avec tout le catalogue (seuls les 120 produits les plus vendus s'affichent en tuiles)."
+ "version": "0.2.27",
+ "file": "kayn-superette-0.2.27.zip",
+ "sha256": "f2637808e0131a63c1ee7bfdce653e1183bea57ed104ef9d660e0d0b58e03109",
+ "size": 523884,
+ "date": "2026-12-20T15:04:40.734Z",
+ "notes": "Pourquoi cette mise à jour : chez EL BARAKA, un ticket bloqué arrêtait l'imprimante et chaque ticket était suivi d'un long papier blanc. Maintenant l'imprimante à tickets est mise par défaut et débloquée toute seule, la page imprimée a la hauteur exacte du ticket, « Imprimer le ticket » imprime en un toucher, un bandeau « Débloquer » apparaît dans la caisse et les Réglages proposent un ticket test."
 }
