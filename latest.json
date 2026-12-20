@@ -1,8 +1,8 @@
 {
- "version": "0.2.27",
- "file": "kayn-superette-0.2.27.zip",
- "sha256": "f2637808e0131a63c1ee7bfdce653e1183bea57ed104ef9d660e0d0b58e03109",
- "size": 523884,
- "date": "2026-12-20T15:04:40.734Z",
- "notes": "Pourquoi cette mise à jour : chez EL BARAKA, un ticket bloqué arrêtait l'imprimante et chaque ticket était suivi d'un long papier blanc. Maintenant l'imprimante à tickets est mise par défaut et débloquée toute seule, la page imprimée a la hauteur exacte du ticket, « Imprimer le ticket » imprime en un toucher, un bandeau « Débloquer » apparaît dans la caisse et les Réglages proposent un ticket test."
+ "version": "0.2.28",
+ "file": "kayn-superette-0.2.28.zip",
+ "sha256": "dbcbb1104f5c173367128667a85def3dbd07c84cd6de3fac8f935deec4334eec",
+ "size": 525891,
+ "date": "2026-12-20T15:12:38.260Z",
+ "notes": "Pourquoi cette mise à jour : à EL BARAKA, la fenêtre « Imprimer » s'ouvrait à chaque ticket car KAYN était ouvert dans Edge normal. L'icône KAYN du bureau ouvre maintenant la caisse en mode caisse (le ticket sort directement), et la caisse a sa propre fenêtre Edge même si Edge est déjà ouvert."
 }
