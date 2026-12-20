@@ -1,8 +1,8 @@
 {
- "version": "0.2.25",
- "file": "kayn-superette-0.2.25.zip",
- "sha256": "6d79297dc493c2b96fdaf594e9950e40aa0d9954cf10fcc362f503e2ec506d59",
- "size": 507287,
- "date": "2026-12-20T11:55:05.558Z",
- "notes": "Pourquoi cette mise à jour : le catalogue des produits vendus en Algérie (≈ 43 000) arrive en une seule fois au lieu de 12 000 toutes les 20 minutes, et le magasin envoie chaque jour à KAYN ses ventes, stocks et fournisseurs (jamais ses clients) pour le suivi."
+ "version": "0.2.26",
+ "file": "kayn-superette-0.2.26.zip",
+ "sha256": "b6d7ebc6af98876ae63f378280551d8209d502a9850b29145c5d41fa597088cc",
+ "size": 511139,
+ "date": "2026-12-20T12:31:24.337Z",
+ "notes": "Pourquoi cette mise à jour : un bouton met en vente tous les produits vendus en Algérie au prix estimé (stock 0, à corriger ensuite), et la caisse reste rapide même avec tout le catalogue (seuls les 120 produits les plus vendus s'affichent en tuiles)."
 }
