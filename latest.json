@@ -1,8 +1,8 @@
 {
- "version": "0.2.30",
- "file": "kayn-superette-0.2.30.zip",
- "sha256": "fba33976d7f36e079da6aba66693fa68d06ce20fa348d5589f45146af79b7c80",
- "size": 532674,
- "date": "2026-12-20T15:59:21.997Z",
- "notes": "Pourquoi cette mise à jour : à EL BARAKA, le ticket sortait petit au milieu d'une grande page avec la date en haut. Sur le PC de la caisse, le ticket est maintenant envoyé directement à l'imprimante : pleine largeur du rouleau, sans date, coupé juste après le pied, noms en arabe compris. Ailleurs, impression comme avant."
+ "version": "0.2.31",
+ "file": "kayn-superette-0.2.31.zip",
+ "sha256": "20378e3703d9838cca95e2a1d4884dfbd3367e8cef65e2800648807bfb0023a7",
+ "size": 545655,
+ "date": "2026-12-20T16:14:13.672Z",
+ "notes": "Pourquoi cette mise à jour : les magasins vendent des produits pesés et des produits sans code-barres (pain, légumes, viande, vrac). KAYN lit maintenant les étiquettes de toutes les balances vendues en Algérie (réglage par marque et test d'une étiquette), et propose une liste prête de 66 produits sans code-barres, vendus par gros boutons à icône ou par un code court tapé (ex. 101 = pain), sans jamais créer de doublon."
 }
