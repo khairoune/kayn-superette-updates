@@ -1,8 +1,8 @@
 {
- "version": "0.2.24",
- "file": "kayn-superette-0.2.24.zip",
- "sha256": "cc256629329a80664d270f2acbeb00a477b8d5648c59da26e6cc6b0a75ed2679",
- "size": 506017,
- "date": "2026-12-20T11:35:04.720Z",
- "notes": "Pourquoi cette mise à jour : le stock se corrige en un clic (cliquer sur une ligne de la page Stock, taper la vraie quantité, choisir le motif) ; nouveau réglage « Écran de la caisse » pour ouvrir la caisse en fenêtre normale au lieu du plein écran."
+ "version": "0.2.25",
+ "file": "kayn-superette-0.2.25.zip",
+ "sha256": "6d79297dc493c2b96fdaf594e9950e40aa0d9954cf10fcc362f503e2ec506d59",
+ "size": 507287,
+ "date": "2026-12-20T11:55:05.558Z",
+ "notes": "Pourquoi cette mise à jour : le catalogue des produits vendus en Algérie (≈ 43 000) arrive en une seule fois au lieu de 12 000 toutes les 20 minutes, et le magasin envoie chaque jour à KAYN ses ventes, stocks et fournisseurs (jamais ses clients) pour le suivi."
 }
