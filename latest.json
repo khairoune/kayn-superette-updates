@@ -1,8 +1,8 @@
 {
- "version": "0.2.23",
- "file": "kayn-superette-0.2.23.zip",
- "sha256": "a4319b53fd14453f67cc8b7cd657bfe1448a696d84f007fb0decb2d7119dd765",
- "size": 502418,
- "date": "2026-12-20T11:21:35.330Z",
- "notes": "Pourquoi cette mise à jour : tous les produits vendus en Algérie (≈ 43 000) arrivent avec leur prix estimé, dans une liste compacte où il suffit de taper le stock ; codes-barres toujours en chiffres même avec une douchette sur clavier français ; impression du ticket directe sur l'imprimante en mode caisse et bouton Imprimer toujours actif ; menu simplifié (Inventaire dans la page Stock)."
+ "version": "0.2.24",
+ "file": "kayn-superette-0.2.24.zip",
+ "sha256": "cc256629329a80664d270f2acbeb00a477b8d5648c59da26e6cc6b0a75ed2679",
+ "size": 506017,
+ "date": "2026-12-20T11:35:04.720Z",
+ "notes": "Pourquoi cette mise à jour : le stock se corrige en un clic (cliquer sur une ligne de la page Stock, taper la vraie quantité, choisir le motif) ; nouveau réglage « Écran de la caisse » pour ouvrir la caisse en fenêtre normale au lieu du plein écran."
 }
