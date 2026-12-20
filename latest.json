@@ -1,8 +1,8 @@
 {
- "version": "0.2.28",
- "file": "kayn-superette-0.2.28.zip",
- "sha256": "dbcbb1104f5c173367128667a85def3dbd07c84cd6de3fac8f935deec4334eec",
- "size": 525891,
- "date": "2026-12-20T15:12:38.260Z",
- "notes": "Pourquoi cette mise à jour : à EL BARAKA, la fenêtre « Imprimer » s'ouvrait à chaque ticket car KAYN était ouvert dans Edge normal. L'icône KAYN du bureau ouvre maintenant la caisse en mode caisse (le ticket sort directement), et la caisse a sa propre fenêtre Edge même si Edge est déjà ouvert."
+ "version": "0.2.29",
+ "file": "kayn-superette-0.2.29.zip",
+ "sha256": "640fca9be5305145ec4c6a5a796b04609ad99787f5bd5e8794ec28cc507cdfdf",
+ "size": 527363,
+ "date": "2026-12-20T15:28:36.507Z",
+ "notes": "Pourquoi cette mise à jour : à EL BARAKA, la caisse restée ouverte pendant la mise à jour gardait l'ancien fonctionnement (fenêtre « Imprimer », grand ticket). Après chaque mise à jour, la caisse du PC serveur se ferme et se rouvre toute seule en mode caisse, et les autres écrans se rechargent dès qu'aucune vente n'est en cours."
 }
