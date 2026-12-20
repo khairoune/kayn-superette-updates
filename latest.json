@@ -1,8 +1,8 @@
 {
- "version": "0.2.29",
- "file": "kayn-superette-0.2.29.zip",
- "sha256": "640fca9be5305145ec4c6a5a796b04609ad99787f5bd5e8794ec28cc507cdfdf",
- "size": 527363,
- "date": "2026-12-20T15:28:36.507Z",
- "notes": "Pourquoi cette mise à jour : à EL BARAKA, la caisse restée ouverte pendant la mise à jour gardait l'ancien fonctionnement (fenêtre « Imprimer », grand ticket). Après chaque mise à jour, la caisse du PC serveur se ferme et se rouvre toute seule en mode caisse, et les autres écrans se rechargent dès qu'aucune vente n'est en cours."
+ "version": "0.2.30",
+ "file": "kayn-superette-0.2.30.zip",
+ "sha256": "fba33976d7f36e079da6aba66693fa68d06ce20fa348d5589f45146af79b7c80",
+ "size": 532674,
+ "date": "2026-12-20T15:59:21.997Z",
+ "notes": "Pourquoi cette mise à jour : à EL BARAKA, le ticket sortait petit au milieu d'une grande page avec la date en haut. Sur le PC de la caisse, le ticket est maintenant envoyé directement à l'imprimante : pleine largeur du rouleau, sans date, coupé juste après le pied, noms en arabe compris. Ailleurs, impression comme avant."
 }
