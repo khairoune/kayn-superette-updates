@@ -1,8 +1,8 @@
 {
- "version": "0.2.21",
- "file": "kayn-superette-0.2.21.zip",
- "sha256": "27dd98449a74b8b6f10e6f4ea215e0c71ad587e4b71a9a022a4ea9153ee013fd",
- "size": 485023,
- "date": "2026-12-19T21:12:01.793Z",
- "notes": "Pourquoi cette mise à jour : votre logiciel reçoit maintenant le catalogue vérifié de KAYN — des milliers de vrais produits vendus en Algérie, avec leur code-barres et leur photo. Ils arrivent dans Produits → « À mettre en prix » : vous tapez le prix de ceux que vous avez en rayon et ils sont aussitôt vendables. Rien n'est vendu sans prix, vos produits ne sont jamais modifiés, et la vente ne dépend jamais d'Internet."
+ "version": "0.2.22",
+ "file": "kayn-superette-0.2.22.zip",
+ "sha256": "5ef2ed510522e1b4c84f823e72245cfbc40619a46d8de0e5bfd08a478dd632d6",
+ "size": 497825,
+ "date": "2026-12-20T10:37:49.897Z",
+ "notes": "Pourquoi cette mise à jour : les produits vendus en Algérie arrivent avec un prix estimé et se mettent en vente avec leur stock de départ ; codes-barres en majuscules ; réception par scan ou par nom ; boutons « + » pour créer fournisseur, produit et client sur place ; bouton Inventaire dans Stock ; fin de la page noire d'Edge en plein écran ; fenêtres corrigées sur téléphone."
 }
