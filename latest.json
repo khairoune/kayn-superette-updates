@@ -1,8 +1,8 @@
 {
- "version": "0.2.35",
- "file": "kayn-superette-0.2.35.zip",
- "sha256": "3ab922afc1998322875b917adc057ef44011840d012754214e50f3b5dec69a2c",
- "size": 554659,
- "date": "2026-12-21T10:18:11.320Z",
- "notes": "Pourquoi cette mise à jour : l'assistance à distance (RustDesk) ne s'installait pas sur certains PC Windows ; elle s'installe maintenant toute seule, toujours vérifiée (fichier officiel exact)."
+ "version": "0.2.36",
+ "file": "kayn-superette-0.2.36.zip",
+ "sha256": "35057ca535c00f3266a252b1cb2e5b346a925695606dcaaf7ba4e67b697ec851",
+ "size": 555953,
+ "date": "2026-12-21T14:21:06.338Z",
+ "notes": "Pourquoi cette mise à jour : plus de sécurité avant la vente — compte bloqué 10 minutes après 10 mots de passe faux, le caissier ne voit plus les prix d'achat ni les marges, heures affichées en 24 h, écrans corrigés sur téléphone."
 }
