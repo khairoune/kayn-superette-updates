@@ -1,8 +1,8 @@
 {
- "version": "0.2.33",
- "file": "kayn-superette-0.2.33.zip",
- "sha256": "de8179ef0e9813c2c015a6dd5bb8048b2b4b4db60a89737d8d9dc4b381753abb",
- "size": 547380,
- "date": "2026-12-21T07:15:41.730Z",
- "notes": "Pourquoi cette mise à jour : un magasin pouvait créer deux fois le même produit ; KAYN refuse maintenant un produit au même nom (ou même nom arabe) et renvoie vers le produit existant ou vers sa mise en prix."
+ "version": "0.2.34",
+ "file": "kayn-superette-0.2.34.zip",
+ "sha256": "3e524a3944325c2cd1013d019dbbb1ec59dd98d047b2ca0b269c096a505133c0",
+ "size": 554364,
+ "date": "2026-12-21T09:21:58.038Z",
+ "notes": "Pourquoi cette mise à jour : KAYN Services peut maintenant dépanner le magasin à distance. RustDesk (gratuit) s'installe tout seul avec le logiciel, l'identifiant arrive chez KAYN Services ; le magasin peut le désactiver dans Système."
 }
