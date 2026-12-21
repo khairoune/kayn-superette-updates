@@ -1,8 +1,8 @@
 {
- "version": "0.2.32",
- "file": "kayn-superette-0.2.32.zip",
- "sha256": "3d4d3947879821e3d99b52fc0fe77d86d4c822689625f66a6603ef8166d719ae",
- "size": 546381,
- "date": "2026-12-20T17:37:41.852Z",
- "notes": "Pourquoi cette mise à jour : à EL BARAKA, la case Crédit de l'encaissement était grisée sans explication (un crédit doit être noté sur un client). Elle devient un bouton « Choisir le client » : on choisit le client et on revient directement à l'encaissement."
+ "version": "0.2.33",
+ "file": "kayn-superette-0.2.33.zip",
+ "sha256": "de8179ef0e9813c2c015a6dd5bb8048b2b4b4db60a89737d8d9dc4b381753abb",
+ "size": 547380,
+ "date": "2026-12-21T07:15:41.730Z",
+ "notes": "Pourquoi cette mise à jour : un magasin pouvait créer deux fois le même produit ; KAYN refuse maintenant un produit au même nom (ou même nom arabe) et renvoie vers le produit existant ou vers sa mise en prix."
 }
