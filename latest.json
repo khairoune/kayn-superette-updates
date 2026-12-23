@@ -1,8 +1,8 @@
 {
- "version": "0.2.38",
- "file": "kayn-superette-0.2.38.zip",
- "sha256": "30b68dfd250d6bd3860932217ab39fac357ebaf4bf677913295cbacbe633e607",
- "size": 630830,
- "date": "2026-12-23T14:56:12.104Z",
- "notes": "Pourquoi cette mise à jour : utiliser KAYN sur téléphone (écrans adaptés, scan avec la caméra, ticket sur l'imprimante du magasin, appli Android) et bouton Serveur visible en haut pour connecter les téléphones."
+ "version": "0.2.39",
+ "file": "kayn-superette-0.2.39.zip",
+ "sha256": "368680cbc22984c61ebc61b3e781dc9b8cbd836f80c54615f94af5a50d700c38",
+ "size": 631085,
+ "date": "2026-12-23T15:50:11.066Z",
+ "notes": "Pourquoi cette mise à jour : encaisser plus vite (le montant est déjà écrit, Entrée suffit) et voir les alertes en haut de l'écran."
 }
