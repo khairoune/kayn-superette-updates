@@ -1,8 +1,8 @@
 {
- "version": "0.2.40",
- "file": "kayn-superette-0.2.40.zip",
- "sha256": "d5208a98f499629ff64e7a9a7ddfee28f996d58dd437485062dd789cefe6e60b",
- "size": 730952,
- "date": "2026-12-26T12:29:00.779Z",
- "notes": "Pourquoi cette mise à jour : la caisse s'ouvre et se clôture presque toute seule (une caisse par PC, PIN réglable par compte), et le gérant gagne des outils : remises en % ou DA, bouton Arrondir, promotions (prix, %, 2+1 offert), rôles et droits modifiables en français et en arabe, tâches répétées avec rappel Telegram, fiche fournisseur complète et annuaire des fournisseurs validé par KAYN, date de péremption obligatoire pour les produits périssables, diagnostic avec le téléphone du magasin."
+ "version": "0.2.41",
+ "file": "kayn-superette-0.2.41.zip",
+ "sha256": "027f1b565e586b6d482cd5da0f7e192740053ef87f4a6dac40d0b08cd35d88a3",
+ "size": 743699,
+ "date": "2026-12-26T13:28:19.402Z",
+ "notes": "Pourquoi cette mise à jour : l'annuaire KAYN des fournisseurs devient plus utile. Un fournisseur peut avoir plusieurs contacts (par région ou par produit) ; votre magasin reçoit seulement ceux de sa wilaya (à régler dans Réglages → Magasin). Vous pouvez proposer un nouveau contact ou signaler un numéro faux, et le logiciel vous prévient si un fournisseur est déjà dans l'annuaire."
 }
