@@ -1,8 +1,8 @@
 {
- "version": "0.2.39",
- "file": "kayn-superette-0.2.39.zip",
- "sha256": "368680cbc22984c61ebc61b3e781dc9b8cbd836f80c54615f94af5a50d700c38",
- "size": 631085,
- "date": "2026-12-23T15:50:11.066Z",
- "notes": "Pourquoi cette mise à jour : encaisser plus vite (le montant est déjà écrit, Entrée suffit) et voir les alertes en haut de l'écran."
+ "version": "0.2.40",
+ "file": "kayn-superette-0.2.40.zip",
+ "sha256": "d5208a98f499629ff64e7a9a7ddfee28f996d58dd437485062dd789cefe6e60b",
+ "size": 730952,
+ "date": "2026-12-26T12:29:00.779Z",
+ "notes": "Pourquoi cette mise à jour : la caisse s'ouvre et se clôture presque toute seule (une caisse par PC, PIN réglable par compte), et le gérant gagne des outils : remises en % ou DA, bouton Arrondir, promotions (prix, %, 2+1 offert), rôles et droits modifiables en français et en arabe, tâches répétées avec rappel Telegram, fiche fournisseur complète et annuaire des fournisseurs validé par KAYN, date de péremption obligatoire pour les produits périssables, diagnostic avec le téléphone du magasin."
 }
