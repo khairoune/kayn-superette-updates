@@ -1,8 +1,8 @@
 {
- "version": "0.2.43",
- "file": "kayn-superette-0.2.43.zip",
- "sha256": "c43cf62883f149ae60920bc967404aa8d39a0876a2cab54251ccd23279b7d0ff",
- "size": 747919,
- "date": "2026-12-27T12:58:44.517Z",
- "notes": "Pourquoi cette mise à jour : l'installateur (Setup) sert aussi à mettre à jour un magasin sans Internet et fait d'abord une sauvegarde vérifiée de vos données. La désinstallation retire maintenant tout (logiciel, base de données, RustDesk) après deux confirmations, en gardant une dernière sauvegarde dans Documents publics."
+ "version": "0.2.44",
+ "file": "kayn-superette-0.2.44.zip",
+ "sha256": "4a8225b5506e394fab29c29a17ef521663bc456e7d9fefe0929bb1081d052574",
+ "size": 748259,
+ "date": "2026-12-27T13:24:06.193Z",
+ "notes": "Pourquoi cette mise à jour : l'installateur vérifie maintenant tout ce qui existe déjà sur le PC avant d'installer (ancienne installation, base de données, place sur le disque) et répare seul les restes d'une ancienne version, sans jamais effacer de données. En cas de problème, il affiche la raison exacte."
 }
