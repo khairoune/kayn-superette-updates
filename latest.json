@@ -1,8 +1,8 @@
 {
- "version": "0.2.42",
- "file": "kayn-superette-0.2.42.zip",
- "sha256": "1bf8bfc40c1108729e6ce00f2c2628a4e45c51e4c84e3abd5dd7af48f7478bd9",
- "size": 747563,
- "date": "2026-12-27T12:38:25.485Z",
- "notes": "Pourquoi cette mise à jour : la liste des produits démarre vide (les produits d'exemple jamais utilisés sont retirés). Un seul bouton « Ajouter un produit » en haut, et un champ pour scanner un code-barres : le produit s'ouvre, ou une nouvelle fiche avec le code déjà écrit. Un nouveau produit demande toujours le prix de vente, le prix d'achat et le stock de départ."
+ "version": "0.2.43",
+ "file": "kayn-superette-0.2.43.zip",
+ "sha256": "c43cf62883f149ae60920bc967404aa8d39a0876a2cab54251ccd23279b7d0ff",
+ "size": 747919,
+ "date": "2026-12-27T12:58:44.517Z",
+ "notes": "Pourquoi cette mise à jour : l'installateur (Setup) sert aussi à mettre à jour un magasin sans Internet et fait d'abord une sauvegarde vérifiée de vos données. La désinstallation retire maintenant tout (logiciel, base de données, RustDesk) après deux confirmations, en gardant une dernière sauvegarde dans Documents publics."
 }
