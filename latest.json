@@ -1,8 +1,8 @@
 {
- "version": "0.2.44",
- "file": "kayn-superette-0.2.44.zip",
- "sha256": "4a8225b5506e394fab29c29a17ef521663bc456e7d9fefe0929bb1081d052574",
- "size": 748259,
- "date": "2026-12-27T13:24:06.193Z",
- "notes": "Pourquoi cette mise à jour : l'installateur vérifie maintenant tout ce qui existe déjà sur le PC avant d'installer (ancienne installation, base de données, place sur le disque) et répare seul les restes d'une ancienne version, sans jamais effacer de données. En cas de problème, il affiche la raison exacte."
+ "version": "0.2.45",
+ "file": "kayn-superette-0.2.45.zip",
+ "sha256": "41f1b27af005b41f3e74bc21bbd8f2c70a62af5f8551948b849b32c00d1f2d76",
+ "size": 769889,
+ "date": "2026-12-27T13:57:17.619Z",
+ "notes": "Pourquoi cette mise à jour : balance étiqueteuse Rongta — KAYN envoie les produits au poids à la balance (touches, étiquette, prix), alerte au gérant si la balance est hors ligne ; guide d'installation complété."
 }
