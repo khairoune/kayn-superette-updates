@@ -1,8 +1,8 @@
 {
- "version": "0.2.41",
- "file": "kayn-superette-0.2.41.zip",
- "sha256": "027f1b565e586b6d482cd5da0f7e192740053ef87f4a6dac40d0b08cd35d88a3",
- "size": 743699,
- "date": "2026-12-26T13:28:19.402Z",
- "notes": "Pourquoi cette mise à jour : l'annuaire KAYN des fournisseurs devient plus utile. Un fournisseur peut avoir plusieurs contacts (par région ou par produit) ; votre magasin reçoit seulement ceux de sa wilaya (à régler dans Réglages → Magasin). Vous pouvez proposer un nouveau contact ou signaler un numéro faux, et le logiciel vous prévient si un fournisseur est déjà dans l'annuaire."
+ "version": "0.2.42",
+ "file": "kayn-superette-0.2.42.zip",
+ "sha256": "1bf8bfc40c1108729e6ce00f2c2628a4e45c51e4c84e3abd5dd7af48f7478bd9",
+ "size": 747563,
+ "date": "2026-12-27T12:38:25.485Z",
+ "notes": "Pourquoi cette mise à jour : la liste des produits démarre vide (les produits d'exemple jamais utilisés sont retirés). Un seul bouton « Ajouter un produit » en haut, et un champ pour scanner un code-barres : le produit s'ouvre, ou une nouvelle fiche avec le code déjà écrit. Un nouveau produit demande toujours le prix de vente, le prix d'achat et le stock de départ."
 }
