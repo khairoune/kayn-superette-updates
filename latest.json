@@ -1,8 +1,8 @@
 {
- "version": "0.2.46",
- "file": "kayn-superette-0.2.46.zip",
- "sha256": "32d250376eff25ee78d27d64409f86f832165b4c5e2e2f1ef003bbd7e0fec6ea",
- "size": 774059,
- "date": "2026-12-27T14:12:26.947Z",
- "notes": "Pourquoi cette mise à jour : la première installation d'un nouveau magasin exige maintenant un code d'activation fourni par KAYN Services (code d'installation affiché à l'écran, envoi WhatsApp). Les magasins déjà installés ne changent pas : rien n'est demandé, rien ne bloque. Comprend aussi la balance étiqueteuse Rongta (0.2.45)."
+ "version": "0.2.47",
+ "file": "kayn-superette-0.2.47.zip",
+ "sha256": "028aaaecd741fe8a5447bfeb35fcd518cdd210c6fa66b9f2a56ed9f193cb945e",
+ "size": 776899,
+ "date": "2026-12-27T15:15:28.097Z",
+ "notes": "Pourquoi cette mise à jour : tous les PC de caisse impriment maintenant le ticket en pleine largeur (comme le PC serveur) ; le ticket test des Réglages sort comme un vrai ticket ; nouveau petit fichier « KAYN-Superette-MiseAJour » pour mettre à jour un magasin sans Internet."
 }
