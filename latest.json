@@ -1,8 +1,8 @@
 {
- "version": "0.2.45",
- "file": "kayn-superette-0.2.45.zip",
- "sha256": "59bd19b00c490fd3be557917863a3afe039dc551e70da8409bb5f152987c75a6",
- "size": 752465,
- "date": "2026-12-27T14:11:05.494Z",
- "notes": "Pourquoi cette mise à jour : la première installation d'un nouveau magasin exige maintenant un code d'activation fourni par KAYN Services (code d'installation affiché à l'écran, envoi WhatsApp). Les magasins déjà installés ne changent pas : rien n'est demandé, rien ne bloque."
+ "version": "0.2.46",
+ "file": "kayn-superette-0.2.46.zip",
+ "sha256": "32d250376eff25ee78d27d64409f86f832165b4c5e2e2f1ef003bbd7e0fec6ea",
+ "size": 774059,
+ "date": "2026-12-27T14:12:26.947Z",
+ "notes": "Pourquoi cette mise à jour : la première installation d'un nouveau magasin exige maintenant un code d'activation fourni par KAYN Services (code d'installation affiché à l'écran, envoi WhatsApp). Les magasins déjà installés ne changent pas : rien n'est demandé, rien ne bloque. Comprend aussi la balance étiqueteuse Rongta (0.2.45)."
 }
