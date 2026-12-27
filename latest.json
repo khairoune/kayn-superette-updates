@@ -1,8 +1,8 @@
 {
- "version": "0.2.48",
- "file": "kayn-superette-0.2.48.zip",
- "sha256": "4061438659d0c54643e97d1e98b46ecb2bbc7e8c4e714a3c1917cd25d0ca22b2",
- "size": 784118,
- "date": "2026-12-27T16:22:00.609Z",
- "notes": "Pourquoi cette mise à jour : les caisses ouvertes sans aucune vente ne bloquent plus la mise à jour (elles se ferment toutes seules) ; bouton Tâches à côté de la Caisse avec un rappel à l'heure et un bouton « Fait » ; on voit dans Système et dans la cloche la mise à jour en attente, les caisses oubliées et l'historique des mises à jour."
+ "version": "0.2.49",
+ "file": "kayn-superette-0.2.49.zip",
+ "sha256": "9e8c80523cf1d409a6cf23b40a9f9a73d62f29f658f86bc552e59668822df95b",
+ "size": 787525,
+ "date": "2026-12-27T17:03:52.682Z",
+ "notes": "Pourquoi cette mise à jour : un même ordinateur garde une seule caisse, quel que soit le navigateur (avant, chaque navigateur créait sa caisse) ; dans Réglages → Caisses on peut maintenant renommer, retirer ou remettre une caisse."
 }
