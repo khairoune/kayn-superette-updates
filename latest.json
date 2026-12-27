@@ -1,8 +1,8 @@
 {
- "version": "0.2.49",
- "file": "kayn-superette-0.2.49.zip",
- "sha256": "9e8c80523cf1d409a6cf23b40a9f9a73d62f29f658f86bc552e59668822df95b",
- "size": 787525,
- "date": "2026-12-27T17:03:52.682Z",
- "notes": "Pourquoi cette mise à jour : un même ordinateur garde une seule caisse, quel que soit le navigateur (avant, chaque navigateur créait sa caisse) ; dans Réglages → Caisses on peut maintenant renommer, retirer ou remettre une caisse."
+ "version": "0.2.50",
+ "file": "kayn-superette-0.2.50.zip",
+ "sha256": "c81b2234148661337aa120812f2493260653de74178767f63d632135a07eda41",
+ "size": 807788,
+ "date": "2026-12-27T19:10:28.712Z",
+ "notes": "Pourquoi cette mise à jour : vérificateur de prix — un PC ou une tablette en libre-service où le client scanne un produit et voit son prix (photo, promo, prix au kg) ; codes inconnus signalés au gérant ; écran de connexion corrigé sur téléphone."
 }
