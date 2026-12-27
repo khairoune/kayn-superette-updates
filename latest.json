@@ -1,8 +1,8 @@
 {
- "version": "0.2.47",
- "file": "kayn-superette-0.2.47.zip",
- "sha256": "028aaaecd741fe8a5447bfeb35fcd518cdd210c6fa66b9f2a56ed9f193cb945e",
- "size": 776899,
- "date": "2026-12-27T15:15:28.097Z",
- "notes": "Pourquoi cette mise à jour : tous les PC de caisse impriment maintenant le ticket en pleine largeur (comme le PC serveur) ; le ticket test des Réglages sort comme un vrai ticket ; nouveau petit fichier « KAYN-Superette-MiseAJour » pour mettre à jour un magasin sans Internet."
+ "version": "0.2.48",
+ "file": "kayn-superette-0.2.48.zip",
+ "sha256": "4061438659d0c54643e97d1e98b46ecb2bbc7e8c4e714a3c1917cd25d0ca22b2",
+ "size": 784118,
+ "date": "2026-12-27T16:22:00.609Z",
+ "notes": "Pourquoi cette mise à jour : les caisses ouvertes sans aucune vente ne bloquent plus la mise à jour (elles se ferment toutes seules) ; bouton Tâches à côté de la Caisse avec un rappel à l'heure et un bouton « Fait » ; on voit dans Système et dans la cloche la mise à jour en attente, les caisses oubliées et l'historique des mises à jour."
 }
