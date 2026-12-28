@@ -1,8 +1,8 @@
 {
- "version": "0.2.50",
- "file": "kayn-superette-0.2.50.zip",
- "sha256": "c81b2234148661337aa120812f2493260653de74178767f63d632135a07eda41",
- "size": 807788,
- "date": "2026-12-27T19:10:28.712Z",
- "notes": "Pourquoi cette mise à jour : vérificateur de prix — un PC ou une tablette en libre-service où le client scanne un produit et voit son prix (photo, promo, prix au kg) ; codes inconnus signalés au gérant ; écran de connexion corrigé sur téléphone."
+ "version": "0.2.51",
+ "file": "kayn-superette-0.2.51.zip",
+ "sha256": "c059f97a3c15c6b4bb5b52a3e1aa032e9bee41095accb3d80e1421358f1d101d",
+ "size": 808452,
+ "date": "2026-12-28T13:31:05.932Z",
+ "notes": "Pourquoi cette mise à jour : les vieux PC sous Windows 7 peuvent maintenant servir de caisse ou de vérificateur de prix (installateur Poste Windows 7, 32 et 64 bits, avec ticket direct)."
 }
