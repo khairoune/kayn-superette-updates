@@ -1,8 +1,8 @@
 {
- "version": "0.2.51",
- "file": "kayn-superette-0.2.51.zip",
- "sha256": "c059f97a3c15c6b4bb5b52a3e1aa032e9bee41095accb3d80e1421358f1d101d",
- "size": 808452,
- "date": "2026-12-28T13:31:05.932Z",
- "notes": "Pourquoi cette mise à jour : les vieux PC sous Windows 7 peuvent maintenant servir de caisse ou de vérificateur de prix (installateur Poste Windows 7, 32 et 64 bits, avec ticket direct)."
+ "version": "0.2.52",
+ "file": "kayn-superette-0.2.52.zip",
+ "sha256": "25897c992e3f2156a6a5ae87f035777ec670ba0c5b95ef2764e17c015a1849de",
+ "size": 823783,
+ "date": "2026-12-28T13:42:52.949Z",
+ "notes": "Pourquoi cette mise à jour : reprise d'un autre logiciel de caisse — Produits → Importer → onglet « Autre logiciel (Excel) » : produits, codes-barres (plusieurs par produit), cartons, codes courts et stock de départ repris d'un coup depuis l'export Excel de l'ancien logiciel (Herosystem et formats semblables), sans doublon."
 }
