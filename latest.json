@@ -1,8 +1,8 @@
 {
- "version": "0.2.53",
- "file": "kayn-superette-0.2.53.zip",
- "sha256": "1a97168bd2fcbcaca48e5aaf7b2e6ac9fd8eff8d2042980fc81c1042776afab8",
- "size": 867483,
- "date": "2026-12-28T18:17:09.085Z",
- "notes": "Pourquoi cette mise à jour : la caisse et tout le logiciel marchent au clavier comme les logiciels du marché — scanner à la suite, touche * pour taper la quantité (ex. 5*12) puis Entrée, flèches pour corriger une ligne, confirmation des grosses quantités, touches réglables (F1 pour l'aide), code inconnu → nouveau produit, PIN du gérant au lieu d'un refus, aucun champ obligatoire pour ajouter un produit, import de tous les produits, recherche par code, nom ou référence."
+ "version": "0.2.54",
+ "file": "kayn-superette-0.2.54.zip",
+ "sha256": "a62adc0e4aca48c0d6c28013c87750b93b3d46cc1f894c8663aadc8ff2138595",
+ "size": 882956,
+ "date": "2026-12-28T19:08:34.007Z",
+ "notes": "Pourquoi cette mise à jour : tous les produits d'un fichier importé entrent (les produits déjà présents sont mis à jour, stock compris) ; supprimer ou mettre le stock à zéro sur plusieurs produits cochés (confirmation « oui je valide ») ; plus de caisse créée en ouvrant seulement une fiche ou un écran ; toutes les opérations refusées ou en erreur sont notées dans le journal d'activité ; message clair si on lance le serveur sous Windows 7."
 }
