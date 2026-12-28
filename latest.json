@@ -1,8 +1,8 @@
 {
- "version": "0.2.54",
- "file": "kayn-superette-0.2.54.zip",
- "sha256": "a62adc0e4aca48c0d6c28013c87750b93b3d46cc1f894c8663aadc8ff2138595",
- "size": 882956,
- "date": "2026-12-28T19:08:34.007Z",
- "notes": "Pourquoi cette mise à jour : tous les produits d'un fichier importé entrent (les produits déjà présents sont mis à jour, stock compris) ; supprimer ou mettre le stock à zéro sur plusieurs produits cochés (confirmation « oui je valide ») ; plus de caisse créée en ouvrant seulement une fiche ou un écran ; toutes les opérations refusées ou en erreur sont notées dans le journal d'activité ; message clair si on lance le serveur sous Windows 7."
+ "version": "0.2.55",
+ "file": "kayn-superette-0.2.55.zip",
+ "sha256": "54fb0a1b09bf16b88f48d573b4a74bd4f5b7d3b62322c43568c78078c366d6d8",
+ "size": 890810,
+ "date": "2026-12-28T21:26:29.927Z",
+ "notes": "Pourquoi cette mise à jour : à la caisse, les produits s'affichent pendant qu'on tape (nom, référence ou partie du code) sans appuyer sur Entrée ; tableau de bord mieux organisé (aujourd'hui comparé à hier, ventes, caisse, à surveiller) ; « Prix de vente » écrit en clair ; chaque case de la fiche produit explique son rôle."
 }
