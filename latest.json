@@ -1,8 +1,8 @@
 {
- "version": "0.2.60",
- "file": "kayn-superette-0.2.60.zip",
- "sha256": "73d45cb567d4b33e14b858a8e25300e305b3df29a8fd7a94af24dd46d2ca8d19",
- "size": 927044,
- "date": "2026-12-29T13:49:27.111Z",
- "notes": "Pourquoi cette mise à jour : à la caisse, une case pour le code-barres, le code ou la référence et une case à côté pour le nom (« OE » ne trouve que le produit OE) ; plus de case Quantité après chaque scan : + ajoute une pièce, − en retire une, Entrée encaisse ; Produits et Stock sont deux boutons séparés du menu ; la recherche se fait par « Code-barres / Référence » ou par « Nom » dans Produits et dans Stock ; Stock a un bouton « Nouveau produit » ; la page Produits n'affiche plus la valeur du stock."
+ "version": "0.2.61",
+ "file": "kayn-superette-0.2.61.zip",
+ "sha256": "4a1aa7348ce8ac4abcb44e884331f715a7474f2259a122fe4fe98a90965edc3b",
+ "size": 927425,
+ "date": "2026-12-29T14:18:10.655Z",
+ "notes": "Pourquoi cette mise à jour : à l'import depuis un ancien logiciel de caisse, le « Code Promo » d'un produit sans quantité de carton (par exemple « FF ») devient un code-barres du produit : il se trouve maintenant au scan et dans la recherche « Code-barres / Référence » (caisse, Produits, Stock). Réimportez le fichier des produits pour ajouter ces codes aux produits déjà là."
 }
