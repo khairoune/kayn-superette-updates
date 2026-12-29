@@ -1,8 +1,8 @@
 {
- "version": "0.2.58",
- "file": "kayn-superette-0.2.58.zip",
- "sha256": "54ae723438dec92f1143484fc67be45e04977e18ace0ded7d978d95f60b44e85",
- "size": 914040,
- "date": "2026-12-29T12:46:15.627Z",
- "notes": "Pourquoi cette mise à jour : logiciel plus simple et codes-barres du magasin enfin tous reconnus. Plus d'écran Accueil : la caisse s'ouvre directement, et un bouton Paramètres a sa place dans le menu. Un produit supprimé disparaît vraiment (plus d'actif / inactif) : stock remis à zéro, codes libérés, ventes passées intactes. Les codes courts avec des lettres (« OE », « A », « 5L ») sont acceptés à l'import et à la caisse, et taper un code ou une référence à la caisse trouve le produit directement."
+ "version": "0.2.59",
+ "file": "kayn-superette-0.2.59.zip",
+ "sha256": "3bb51a0ed61aeee01ca735079abfc87ef146b7ed35ea59f14fd1d1381ee5b0c7",
+ "size": 923755,
+ "date": "2026-12-29T13:22:57.517Z",
+ "notes": "Pourquoi cette mise à jour : la recherche des produits se fait au choix par code-barres, référence ou nom ; un produit déjà connu demande seulement la quantité ; à la caisse la quantité tapée est posée directement et les touches + / − ajoutent ou retirent une pièce ; Entrée imprime le ticket puis lance la vente suivante ; un code comme « OE » trouve d'abord son produit exact ; Stock a une barre « Ajouter au stock » (scan, nom ou référence puis la quantité) ; la fiche « Ajouter un produit » est simplifiée (code, nom, prix, quantité en grand, balance et péremption par une case)."
 }
