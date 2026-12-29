@@ -1,8 +1,8 @@
 {
- "version": "0.2.61",
- "file": "kayn-superette-0.2.61.zip",
- "sha256": "4a1aa7348ce8ac4abcb44e884331f715a7474f2259a122fe4fe98a90965edc3b",
- "size": 927425,
- "date": "2026-12-29T14:18:10.655Z",
- "notes": "Pourquoi cette mise à jour : à l'import depuis un ancien logiciel de caisse, le « Code Promo » d'un produit sans quantité de carton (par exemple « FF ») devient un code-barres du produit : il se trouve maintenant au scan et dans la recherche « Code-barres / Référence » (caisse, Produits, Stock). Réimportez le fichier des produits pour ajouter ces codes aux produits déjà là."
+ "version": "0.2.62",
+ "file": "kayn-superette-0.2.62.zip",
+ "sha256": "390ca23115ea1ffc2b4bbc7a9e4eca3a5d87015d892d7001b0108797f757aee0",
+ "size": 933032,
+ "date": "2026-12-29T15:43:31.317Z",
+ "notes": "Pourquoi cette mise à jour : la caisse suit les touches + / − et les scans rapides sans en perdre ; le scan marche dans Nouvel achat ; Échap ferme les fenêtres ; un fournisseur ou un client ne peut plus être créé deux fois ; le message de remise trop forte est clair ; une caissière sans PIN apparaît à la connexion ; un versement fournisseur plus grand que l'argent du tiroir n'est plus refusé : le reste est noté « payé hors caisse » et la caisse ne devient plus négative ; les alertes techniques (balance, mise à jour) ne s'affichent plus aux caissières."
 }
