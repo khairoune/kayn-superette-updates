@@ -1,8 +1,8 @@
 {
- "version": "0.2.55",
- "file": "kayn-superette-0.2.55.zip",
- "sha256": "54fb0a1b09bf16b88f48d573b4a74bd4f5b7d3b62322c43568c78078c366d6d8",
- "size": 890810,
- "date": "2026-12-28T21:26:29.927Z",
- "notes": "Pourquoi cette mise à jour : à la caisse, les produits s'affichent pendant qu'on tape (nom, référence ou partie du code) sans appuyer sur Entrée ; tableau de bord mieux organisé (aujourd'hui comparé à hier, ventes, caisse, à surveiller) ; « Prix de vente » écrit en clair ; chaque case de la fiche produit explique son rôle."
+ "version": "0.2.56",
+ "file": "kayn-superette-0.2.56.zip",
+ "sha256": "df744db61e2b57e6586193114675c7c6464df85022036020ff629805451aecd9",
+ "size": 907796,
+ "date": "2026-12-29T10:03:13.651Z",
+ "notes": "Pourquoi cette mise à jour : logiciel plus simple et bien rangé. Menu en 5 rubriques avec un accueil en grosses tuiles et une couleur par rubrique (Caisse vert, Produits orange, Achats violet, Ventes rose, Gestion bleu). Une seule case de recherche sur Produits (scanner, chercher ou créer). Les produits à quantité zéro apparaissent dans Stock et on remplit leur stock en une fois : en liste, même quantité pour plusieurs, fichier Excel ou en scannant, aussi sur téléphone."
 }
