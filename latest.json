@@ -1,8 +1,8 @@
 {
- "version": "0.2.62",
- "file": "kayn-superette-0.2.62.zip",
- "sha256": "390ca23115ea1ffc2b4bbc7a9e4eca3a5d87015d892d7001b0108797f757aee0",
- "size": 933032,
- "date": "2026-12-29T15:43:31.317Z",
- "notes": "Pourquoi cette mise à jour : la caisse suit les touches + / − et les scans rapides sans en perdre ; le scan marche dans Nouvel achat ; Échap ferme les fenêtres ; un fournisseur ou un client ne peut plus être créé deux fois ; le message de remise trop forte est clair ; une caissière sans PIN apparaît à la connexion ; un versement fournisseur plus grand que l'argent du tiroir n'est plus refusé : le reste est noté « payé hors caisse » et la caisse ne devient plus négative ; les alertes techniques (balance, mise à jour) ne s'affichent plus aux caissières."
+ "version": "0.2.63",
+ "file": "kayn-superette-0.2.63.zip",
+ "sha256": "8a59d9e6a7d02cb8d8aa762e265daa0519fd75ed87fa628457a56b2d8e51d1f7",
+ "size": 963229,
+ "date": "2026-12-29T23:28:40.511Z",
+ "notes": "Pourquoi cette mise à jour : tous les modules sont liés — « Ajouter au stock » et un nouveau produit avec quantité créent un achat (« Fournisseur divers » s'il n'y a pas de fournisseur, toujours payé) ; entrées et sorties de caisse avec un motif (électricité, loyer, banque, retrait du gérant…) ; bilan du mois et chiffre d'affaires réglé (encaissé, à crédit, crédits récupérés) ; page « Payé hors caisse » ; clôture depuis la caisse (Alt+C), proposée à la déconnexion, ou automatique à l'heure choisie ; comptage obligatoire réglable ; alertes rangées en 3 onglets (stock fini séparé du stock bas et des périmés) ; Perte avec la liste des produits ; flèches ← → en fin de vente ; boutons plus grands."
 }
