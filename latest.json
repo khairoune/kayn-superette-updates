@@ -1,8 +1,8 @@
 {
- "version": "0.2.56",
- "file": "kayn-superette-0.2.56.zip",
- "sha256": "df744db61e2b57e6586193114675c7c6464df85022036020ff629805451aecd9",
- "size": 907796,
- "date": "2026-12-29T10:03:13.651Z",
- "notes": "Pourquoi cette mise à jour : logiciel plus simple et bien rangé. Menu en 5 rubriques avec un accueil en grosses tuiles et une couleur par rubrique (Caisse vert, Produits orange, Achats violet, Ventes rose, Gestion bleu). Une seule case de recherche sur Produits (scanner, chercher ou créer). Les produits à quantité zéro apparaissent dans Stock et on remplit leur stock en une fois : en liste, même quantité pour plusieurs, fichier Excel ou en scannant, aussi sur téléphone."
+ "version": "0.2.57",
+ "file": "kayn-superette-0.2.57.zip",
+ "sha256": "7f20921719763879666182e80542b6efff0525ff9fe96c4c5acd8487106c49f3",
+ "size": 911573,
+ "date": "2026-12-29T12:18:22.609Z",
+ "notes": "Pourquoi cette mise à jour : la caisse se fait entièrement au clavier, plus vite. Le curseur reste toujours dans la case du code-barres ; après chaque scan la case Quantité s'ouvre (Entrée seule = 1, ou scanner directement le produit suivant) ; Entrée sur la case vide = encaisser, Entrée = valider ; le ticket peut sortir tout seul (réglage). Les codes-barres peuvent contenir des lettres (majuscules ou minuscules, c'est pareil), et l'import reprend tous les codes, même avec des espaces, points ou « / »."
 }
