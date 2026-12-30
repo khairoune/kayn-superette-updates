@@ -1,8 +1,8 @@
 {
- "version": "0.2.64",
- "file": "kayn-superette-0.2.64.zip",
- "sha256": "b53618662974f50dc6bb5e6775710429015d495e364f2828b3a2804b73537a25",
- "size": 1017950,
- "date": "2026-12-30T10:47:46.227Z",
- "notes": "Pourquoi cette mise à jour : une seule caisse par ordinateur (plus de caisses en double), tableau de bord choisi par le magasin, corriger un achat depuis la fiche du fournisseur, tâches modifiables et supprimables, stock actuel bien visible, réglages sur une colonne avec recherche, carte de fidélité (option), canaux de mise à jour."
+ "version": "0.2.65",
+ "file": "kayn-superette-0.2.65.zip",
+ "sha256": "5ea639037ab29a4121d8db8889c1cc46e1209d0a1c357abf0f080f7cb46409e5",
+ "size": 1027442,
+ "date": "2026-12-30T11:55:32.159Z",
+ "notes": "Pourquoi cette mise à jour : réglages rangés en 8 rubriques avec recherche, promotion « pack » (plusieurs produits vendus ensemble à un prix, appliquée seule à la caisse), caisse oubliée un autre jour clôturée toute seule (plus de 2 caisses ouvertes sur un seul PC)."
 }
