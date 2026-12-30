@@ -1,8 +1,8 @@
 {
- "version": "0.2.63",
- "file": "kayn-superette-0.2.63.zip",
- "sha256": "8a59d9e6a7d02cb8d8aa762e265daa0519fd75ed87fa628457a56b2d8e51d1f7",
- "size": 963229,
- "date": "2026-12-29T23:28:40.511Z",
- "notes": "Pourquoi cette mise à jour : tous les modules sont liés — « Ajouter au stock » et un nouveau produit avec quantité créent un achat (« Fournisseur divers » s'il n'y a pas de fournisseur, toujours payé) ; entrées et sorties de caisse avec un motif (électricité, loyer, banque, retrait du gérant…) ; bilan du mois et chiffre d'affaires réglé (encaissé, à crédit, crédits récupérés) ; page « Payé hors caisse » ; clôture depuis la caisse (Alt+C), proposée à la déconnexion, ou automatique à l'heure choisie ; comptage obligatoire réglable ; alertes rangées en 3 onglets (stock fini séparé du stock bas et des périmés) ; Perte avec la liste des produits ; flèches ← → en fin de vente ; boutons plus grands."
+ "version": "0.2.64",
+ "file": "kayn-superette-0.2.64.zip",
+ "sha256": "b53618662974f50dc6bb5e6775710429015d495e364f2828b3a2804b73537a25",
+ "size": 1017950,
+ "date": "2026-12-30T10:47:46.227Z",
+ "notes": "Pourquoi cette mise à jour : une seule caisse par ordinateur (plus de caisses en double), tableau de bord choisi par le magasin, corriger un achat depuis la fiche du fournisseur, tâches modifiables et supprimables, stock actuel bien visible, réglages sur une colonne avec recherche, carte de fidélité (option), canaux de mise à jour."
 }
