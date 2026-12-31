@@ -1,8 +1,8 @@
 {
- "version": "0.2.72",
- "file": "kayn-superette-0.2.72.zip",
- "sha256": "0abdd981858afbff63ef898236508b9881d45e28e6d7451ecd1081561aae73bd",
- "size": 1061469,
- "date": "2026-12-31T12:35:01.901Z",
- "notes": "Pourquoi cette mise à jour : le ticket ne sortait pas ou d'anciens tickets sortaient d'un coup ; l'imprimante est remise en marche toute seule, les anciens tickets ne sont plus jamais imprimés plus tard, et la caissière voit un message clair si l'imprimante ne répond pas."
+ "version": "0.2.73",
+ "file": "kayn-superette-0.2.73.zip",
+ "sha256": "cd36846810e5e4c27d969c496621948575818e10a51b282d6e8a9e59937435be",
+ "size": 1069247,
+ "date": "2026-12-31T14:55:22.531Z",
+ "notes": "Pourquoi cette mise à jour : modifier ou retrouver n'importe quelle vente sans PIN, plusieurs codes-barres (goûts) sur un même produit, et un magasin peut garder seulement ses produits (aucune fiche KAYN, aucun nom arabe KAYN)."
 }
