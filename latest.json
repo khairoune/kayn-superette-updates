@@ -1,8 +1,8 @@
 {
- "version": "0.2.77",
- "file": "kayn-superette-0.2.77.zip",
- "sha256": "a61bb7ae50a2e2ed6572ce82b61a731c1a4760aec8972b7f0ba68af28d7f9fe7",
- "size": 1080908,
- "date": "2026-12-31T16:19:53.558Z",
- "notes": "Pourquoi cette mise à jour : retour, modification et annulation d'une vente sans aucun motif à écrire ; « Modifier » montre d'abord tous les détails de la vente (produits, quantités, prix, paiement)."
+ "version": "0.2.78",
+ "file": "kayn-superette-0.2.78.zip",
+ "sha256": "fea34fc4356ea591aaaea25706d79cd6b179e053c0861c1ed9f7ca300ec0ff45",
+ "size": 1082786,
+ "date": "2026-12-31T16:38:57.537Z",
+ "notes": "Pourquoi cette mise à jour : un code court comme « 1 » tapé dans « Nouveau produit » n'est plus refusé (il devient la référence du produit, trouvée à la caisse), et une vente se modifie depuis la page Ventes : ses produits reviennent dans le panier de la caisse."
 }
