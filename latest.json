@@ -1,8 +1,8 @@
 {
- "version": "0.2.71",
- "file": "kayn-superette-0.2.71.zip",
- "sha256": "a8d145989deaedc9a2b58e9f4fc232fa85bcc55dd5064989c4208bc47b2d650f",
- "size": 1059765,
- "date": "2026-12-31T11:54:07.069Z",
- "notes": "Pourquoi cette mise à jour : l'installation d'un nouveau serveur s'arrêtait (Setup 0.2.70) ; elle marche de nouveau, et un poste de caisse refuse toujours un KAYN vide."
+ "version": "0.2.72",
+ "file": "kayn-superette-0.2.72.zip",
+ "sha256": "0abdd981858afbff63ef898236508b9881d45e28e6d7451ecd1081561aae73bd",
+ "size": 1061469,
+ "date": "2026-12-31T12:35:01.901Z",
+ "notes": "Pourquoi cette mise à jour : le ticket ne sortait pas ou d'anciens tickets sortaient d'un coup ; l'imprimante est remise en marche toute seule, les anciens tickets ne sont plus jamais imprimés plus tard, et la caissière voit un message clair si l'imprimante ne répond pas."
 }
