@@ -1,8 +1,8 @@
 {
- "version": "0.2.73",
- "file": "kayn-superette-0.2.73.zip",
- "sha256": "cd36846810e5e4c27d969c496621948575818e10a51b282d6e8a9e59937435be",
- "size": 1069247,
- "date": "2026-12-31T14:55:22.531Z",
- "notes": "Pourquoi cette mise à jour : modifier ou retrouver n'importe quelle vente sans PIN, plusieurs codes-barres (goûts) sur un même produit, et un magasin peut garder seulement ses produits (aucune fiche KAYN, aucun nom arabe KAYN)."
+ "version": "0.2.74",
+ "file": "kayn-superette-0.2.74.zip",
+ "sha256": "9fb2b72853663c5f318dcbf29da6d81a39f8f8633e218e28d25dbd07a05544ec",
+ "size": 1069940,
+ "date": "2026-12-31T15:10:06.829Z",
+ "notes": "Pourquoi cette mise à jour : à l'import du fichier d'un ancien logiciel, tous les codes-barres d'un produit (un par goût) restent sur ce produit ; avant, certains goûts (ex. chips) n'étaient plus trouvés à la caisse après le nettoyage des fiches KAYN."
 }
