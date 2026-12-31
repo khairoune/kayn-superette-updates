@@ -1,8 +1,8 @@
 {
- "version": "0.2.75",
- "file": "kayn-superette-0.2.75.zip",
- "sha256": "3e8bd9aca9e97c2fa7f332d6d29b9997a86b7abba079e022c4cee093fd989597",
- "size": 1076759,
- "date": "2026-12-31T15:30:25.065Z",
- "notes": "Pourquoi cette mise à jour : le tableau de bord montre le capital du magasin (stock au prix d'achat et de vente, caisse, crédit clients, dettes), la caisse d'aujourd'hui et le chiffre d'affaires total, de l'année ou entre deux dates ; tout se règle dans Personnaliser."
+ "version": "0.2.76",
+ "file": "kayn-superette-0.2.76.zip",
+ "sha256": "7336467626faf085985a971cdbe83681dd52205271865c5d3165e9a7871c4d72",
+ "size": 1079855,
+ "date": "2026-12-31T15:59:59.263Z",
+ "notes": "Pourquoi cette mise à jour : le stock négatif apparaît en « − » dans les alertes (modifier, corriger ou supprimer le produit) ; un achat remonte le stock et rattrape la marge des ventes faites sans prix d'achat ; une mise à jour envoyée à tous n'est plus bloquée « pas disponible » jusqu'au lendemain."
 }
