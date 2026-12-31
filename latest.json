@@ -1,8 +1,8 @@
 {
- "version": "0.2.65",
- "file": "kayn-superette-0.2.65.zip",
- "sha256": "5ea639037ab29a4121d8db8889c1cc46e1209d0a1c357abf0f080f7cb46409e5",
- "size": 1027442,
- "date": "2026-12-30T11:55:32.159Z",
- "notes": "Pourquoi cette mise à jour : réglages rangés en 8 rubriques avec recherche, promotion « pack » (plusieurs produits vendus ensemble à un prix, appliquée seule à la caisse), caisse oubliée un autre jour clôturée toute seule (plus de 2 caisses ouvertes sur un seul PC)."
+ "version": "0.2.66",
+ "file": "kayn-superette-0.2.66.zip",
+ "sha256": "db0f9fa77ce65e5ccd59aa4fc0974153e42de3bfcbd5d0bf2712f32beeb7777a",
+ "size": 1031456,
+ "date": "2026-12-31T07:50:32.495Z",
+ "notes": "Pourquoi cette mise à jour : la caisse d'un poste ne s'ouvrait pas après un redémarrage (fenêtre noire, serveur introuvable). Le serveur passe maintenant son réseau en « Privé » et rouvre son pare-feu tout seul à chaque démarrage, sa caisse s'ouvre sans fenêtre noire ; le Setup vérifie chaque étape (Windows, réseau, serveur, pare-feu, antivirus) et laisse un journal complet sur le bureau. Vos données et votre stock ne sont pas touchés."
 }
