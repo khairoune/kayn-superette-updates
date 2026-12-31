@@ -1,8 +1,8 @@
 {
- "version": "0.2.78",
- "file": "kayn-superette-0.2.78.zip",
- "sha256": "fea34fc4356ea591aaaea25706d79cd6b179e053c0861c1ed9f7ca300ec0ff45",
- "size": 1082786,
- "date": "2026-12-31T16:38:57.537Z",
- "notes": "Pourquoi cette mise à jour : un code court comme « 1 » tapé dans « Nouveau produit » n'est plus refusé (il devient la référence du produit, trouvée à la caisse), et une vente se modifie depuis la page Ventes : ses produits reviennent dans le panier de la caisse."
+ "version": "0.2.79",
+ "file": "kayn-superette-0.2.79.zip",
+ "sha256": "3ee2e510b4a8d6c202bac70b829ce5eefd748a4d99244e5f8fbf2583ac02ce0a",
+ "size": 1090372,
+ "date": "2026-12-31T18:09:31.006Z",
+ "notes": "Pourquoi cette mise à jour : chaque poste peut choisir la couleur du fond de l'écran et passer en mode sombre (plus reposant pour les yeux le soir), depuis Réglages → Apparence ou le bouton en bas du menu."
 }
