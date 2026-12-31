@@ -1,8 +1,8 @@
 {
- "version": "0.2.67",
- "file": "kayn-superette-0.2.67.zip",
- "sha256": "eb84830c655e0d32ceac18716d34278ec32aebc977b53bc0f44bfb5e1dd066f6",
- "size": 1031784,
- "date": "2026-12-31T08:35:11.710Z",
- "notes": "Pourquoi cette mise à jour : correction de l'installation des postes de caisse (le Setup « Poste de caisse » s'arrêtait à la première étape). Comme la 0.2.66 : réseau Privé réglé tout seul sur le serveur, caisse sans fenêtre noire. Vos données et votre stock ne sont pas touchés."
+ "version": "0.2.68",
+ "file": "kayn-superette-0.2.68.zip",
+ "sha256": "9d3126141c05f961859a801d87fb0ae071e914c9c980fa813108bdf8da1c9db9",
+ "size": 1033925,
+ "date": "2026-12-31T09:38:21.091Z",
+ "notes": "Pourquoi cette mise à jour : sur un PC avec un vieux navigateur (Edge 92), un bandeau rouge « Serveur injoignable » s'affichait alors que la caisse était connectée. C'est corrigé, et la caisse s'ouvre maintenant avec le navigateur le plus récent du PC."
 }
