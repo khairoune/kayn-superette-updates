@@ -1,8 +1,8 @@
 {
- "version": "0.2.66",
- "file": "kayn-superette-0.2.66.zip",
- "sha256": "db0f9fa77ce65e5ccd59aa4fc0974153e42de3bfcbd5d0bf2712f32beeb7777a",
- "size": 1031456,
- "date": "2026-12-31T07:50:32.495Z",
- "notes": "Pourquoi cette mise à jour : la caisse d'un poste ne s'ouvrait pas après un redémarrage (fenêtre noire, serveur introuvable). Le serveur passe maintenant son réseau en « Privé » et rouvre son pare-feu tout seul à chaque démarrage, sa caisse s'ouvre sans fenêtre noire ; le Setup vérifie chaque étape (Windows, réseau, serveur, pare-feu, antivirus) et laisse un journal complet sur le bureau. Vos données et votre stock ne sont pas touchés."
+ "version": "0.2.67",
+ "file": "kayn-superette-0.2.67.zip",
+ "sha256": "eb84830c655e0d32ceac18716d34278ec32aebc977b53bc0f44bfb5e1dd066f6",
+ "size": 1031784,
+ "date": "2026-12-31T08:35:11.710Z",
+ "notes": "Pourquoi cette mise à jour : correction de l'installation des postes de caisse (le Setup « Poste de caisse » s'arrêtait à la première étape). Comme la 0.2.66 : réseau Privé réglé tout seul sur le serveur, caisse sans fenêtre noire. Vos données et votre stock ne sont pas touchés."
 }
