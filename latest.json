@@ -1,8 +1,8 @@
 {
- "version": "0.2.68",
- "file": "kayn-superette-0.2.68.zip",
- "sha256": "9d3126141c05f961859a801d87fb0ae071e914c9c980fa813108bdf8da1c9db9",
- "size": 1033925,
- "date": "2026-12-31T09:38:21.091Z",
- "notes": "Pourquoi cette mise à jour : sur un PC avec un vieux navigateur (Edge 92), un bandeau rouge « Serveur injoignable » s'affichait alors que la caisse était connectée. C'est corrigé, et la caisse s'ouvre maintenant avec le navigateur le plus récent du PC."
+ "version": "0.2.69",
+ "file": "kayn-superette-0.2.69.zip",
+ "sha256": "b39af7e237100ceeea3da516de979789b07eb70a90efb80293f225f9c0a27856",
+ "size": 1050138,
+ "date": "2026-12-31T10:20:58.077Z",
+ "notes": "Pourquoi cette mise à jour : au scan, certains produits sortaient avec un autre nom ou un autre prix (codes lus à tort comme étiquette de balance, fiches du catalogue KAYN). C'est corrigé, et un bouton « Garder seulement mes produits » retire les fiches KAYN jamais utilisées sans toucher au stock. Aussi : Entrée = nouvelle vente, tickets en pause annulables, un compte par caissier dès l'installation, plus d'écran blanc sans explication."
 }
