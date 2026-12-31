@@ -1,8 +1,8 @@
 {
- "version": "0.2.70",
- "file": "kayn-superette-0.2.70.zip",
- "sha256": "5589ed484a5462c9433189b3c1f7304082eb3d9f563fdda0bfa9ceb3507b90da",
- "size": 1059643,
- "date": "2026-12-31T11:28:28.771Z",
- "notes": "Pourquoi cette mise à jour : un magasin peut garder seulement ses produits (fiches du catalogue KAYN retirées, catalogue coupé, noms du magasin sans nom arabe KAYN) ; l'installation d'un poste ne bloque plus sur node.exe ; un poste de caisse ne se connecte plus jamais à un KAYN vide et l'ancien serveur laissé sur un poste est désactivé."
+ "version": "0.2.71",
+ "file": "kayn-superette-0.2.71.zip",
+ "sha256": "a8d145989deaedc9a2b58e9f4fc232fa85bcc55dd5064989c4208bc47b2d650f",
+ "size": 1059765,
+ "date": "2026-12-31T11:54:07.069Z",
+ "notes": "Pourquoi cette mise à jour : l'installation d'un nouveau serveur s'arrêtait (Setup 0.2.70) ; elle marche de nouveau, et un poste de caisse refuse toujours un KAYN vide."
 }
