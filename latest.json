@@ -1,8 +1,8 @@
 {
- "version": "0.2.79",
- "file": "kayn-superette-0.2.79.zip",
- "sha256": "3ee2e510b4a8d6c202bac70b829ce5eefd748a4d99244e5f8fbf2583ac02ce0a",
- "size": 1090372,
- "date": "2026-12-31T18:09:31.006Z",
- "notes": "Pourquoi cette mise à jour : chaque poste peut choisir la couleur du fond de l'écran et passer en mode sombre (plus reposant pour les yeux le soir), depuis Réglages → Apparence ou le bouton en bas du menu."
+ "version": "0.2.80",
+ "file": "kayn-superette-0.2.80.zip",
+ "sha256": "decdf768e614430320d354f2be63992a6a9523f65b2b472d75ea1ef55495b0e6",
+ "size": 1095070,
+ "date": "2027-01-01T11:50:09.129Z",
+ "notes": "Pourquoi cette mise à jour : le code d'activation fait maintenant 5 groupes et marche sans Internet ; à la caisse « 1 » ne trouve plus un produit dont la référence contient ce chiffre ; les codes courts de l'ancien logiciel (ex. « 1 » = thon tomate) sont repris sur les produits déjà présents."
 }
