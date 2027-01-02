@@ -1,8 +1,8 @@
 {
- "version": "0.2.81",
- "file": "kayn-superette-0.2.81.zip",
- "sha256": "7d6d3d305c8e9bf7d3ee8ff1f4392fc7d4d4d015cdd92001781e8e40306f4e60",
- "size": 1098455,
- "date": "2027-01-01T15:07:28.922Z",
- "notes": "Pourquoi cette mise à jour : le magasin choisit où sortent les tickets — toutes les caisses sur l'imprimante du serveur, ou chaque caisse sur la sienne ; si l'imprimante du serveur est en panne, le ticket sort sur l'imprimante du PC de la caisse ; la caissière voit où son ticket a été imprimé."
+ "version": "0.2.82",
+ "file": "kayn-superette-0.2.82.zip",
+ "sha256": "9cf339dd45df35ba04b38b6635e84a6238ae3ff101a5172a0976489fcf83876b",
+ "size": 1104002,
+ "date": "2027-01-02T07:06:27.142Z",
+ "notes": "Pourquoi cette mise à jour : les produits d'un autre logiciel sont tous repris (codes de la balance comme 005 vendus au kg, produits au même nom mais à un autre prix gardés séparés, stock additionné) et KAYN lit les étiquettes de toutes les balances (préfixe 00, code lu en 12 chiffres, chiffre de rayon devant le code) ; dans Réglages → Balance, scanner une étiquette suffit pour trouver le bon réglage."
 }
