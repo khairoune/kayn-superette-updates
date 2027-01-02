@@ -1,8 +1,18 @@
 {
- "version": "0.2.84",
- "file": "kayn-superette-0.2.84.zip",
- "sha256": "af10cdff690829a53eb9b5fe8829d5fc54cd5e193b90dfd399b886b3a0c6d986",
- "size": 1105876,
- "date": "2027-01-02T08:35:14.759Z",
- "notes": "Pourquoi cette mise à jour : l'import d'un autre logiciel reprend maintenant tous les codes-barres quand ils sont sur plusieurs colonnes (codebarre1, codebarre2… comme SoukManager), le seuil d'alerte devient le stock minimum, et une ligne sans nom mais avec un code, un prix ou un stock est gardée."
+ "version": "0.2.85",
+ "file": "kayn-superette-0.2.85.zip",
+ "sha256": "efc47a27fa4f049873c78658b3fa49317f4364781269eaf1aa77f65ed343c3b8",
+ "size": 1427123,
+ "date": "2027-01-02T09:24:11.409Z",
+ "notes": "Pourquoi cette mise à jour : KAYN Commerce — le même logiciel s'adapte à votre commerce (supérette, cosmétique, boutique de vêtements, quincaillerie, téléphonie). Une supérette ne voit rien changer. Nouveautés pour les autres métiers : profil du magasin, marque / taille / couleur / saison en listes, variantes taille × couleur, prix de gros et paliers, politique de retours, numéros de série / IMEI et garantie, SAV, commission vendeur, bases de départ par métier. Pour tous : bouton « ? » d'aide sur chaque écran (FR + AR), codes internes et étiquettes à imprimer avec un éditeur libre, inventaire par rayon à plusieurs compteurs, comptage possible par les caissiers.",
+ "versions": [
+  {
+   "version": "0.2.84",
+   "file": "kayn-superette-0.2.84.zip",
+   "sha256": "af10cdff690829a53eb9b5fe8829d5fc54cd5e193b90dfd399b886b3a0c6d986",
+   "size": 1105876,
+   "date": "2027-01-02T08:35:14.759Z",
+   "notes": "Pourquoi cette mise à jour : l'import d'un autre logiciel reprend maintenant tous les codes-barres quand ils sont sur plusieurs colonnes (codebarre1, codebarre2… comme SoukManager), le seuil d'alerte devient le stock minimum, et une ligne sans nom mais avec un code, un prix ou un stock est gardée."
+  }
+ ]
 }
