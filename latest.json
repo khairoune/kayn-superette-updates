@@ -1,8 +1,8 @@
 {
- "version": "0.2.82",
- "file": "kayn-superette-0.2.82.zip",
- "sha256": "9cf339dd45df35ba04b38b6635e84a6238ae3ff101a5172a0976489fcf83876b",
- "size": 1104002,
- "date": "2027-01-02T07:06:27.142Z",
- "notes": "Pourquoi cette mise à jour : les produits d'un autre logiciel sont tous repris (codes de la balance comme 005 vendus au kg, produits au même nom mais à un autre prix gardés séparés, stock additionné) et KAYN lit les étiquettes de toutes les balances (préfixe 00, code lu en 12 chiffres, chiffre de rayon devant le code) ; dans Réglages → Balance, scanner une étiquette suffit pour trouver le bon réglage."
+ "version": "0.2.83",
+ "file": "kayn-superette-0.2.83.zip",
+ "sha256": "91810f69e726940bc30d8cb4bc7497529a1c2b0eb1c0a7162f548157b4018883",
+ "size": 1105140,
+ "date": "2027-01-02T07:25:14.584Z",
+ "notes": "Pourquoi cette mise à jour : l'import depuis un autre logiciel fait maintenant une copie exacte du fichier du client — chaque ligne devient un produit avec le même nom, les mêmes codes, le même prix et le même stock (plus aucune fusion par le nom ni stock additionné) ; réimporter le même fichier met à jour sans doublon."
 }
