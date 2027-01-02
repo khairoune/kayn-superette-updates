@@ -1,10 +1,10 @@
 {
- "version": "0.2.85",
- "file": "kayn-superette-0.2.85.zip",
- "sha256": "efc47a27fa4f049873c78658b3fa49317f4364781269eaf1aa77f65ed343c3b8",
- "size": 1427123,
- "date": "2027-01-02T09:24:11.409Z",
- "notes": "Pourquoi cette mise à jour : KAYN Commerce — le même logiciel s'adapte à votre commerce (supérette, cosmétique, boutique de vêtements, quincaillerie, téléphonie). Une supérette ne voit rien changer. Nouveautés pour les autres métiers : profil du magasin, marque / taille / couleur / saison en listes, variantes taille × couleur, prix de gros et paliers, politique de retours, numéros de série / IMEI et garantie, SAV, commission vendeur, bases de départ par métier. Pour tous : bouton « ? » d'aide sur chaque écran (FR + AR), codes internes et étiquettes à imprimer avec un éditeur libre, inventaire par rayon à plusieurs compteurs, comptage possible par les caissiers.",
+ "version": "0.2.86",
+ "file": "kayn-superette-0.2.86.zip",
+ "sha256": "cef0f83593de146d4044aa8f75a471b901853ea22aff3b90aab4d9af4c41986c",
+ "size": 1506608,
+ "date": "2027-01-02T18:11:00.775Z",
+ "notes": "Pourquoi cette mise à jour : nouveau profil KAYN Agro (phytosanitaires, engrais, semences) avec une base de départ ; pour tous les métiers qui l'activent : facture proforma, bon de livraison et facture (numéros continus par année, TVA et timbre si réglés, A4, ticket, WhatsApp), clients entreprise / revendeur avec NIF, NIS, RC, AI, crédit avec échéance et alerte ; fiche produit agro paramétrable ; produit réservé aux professionnels protégé par le PIN du gérant. Le profil du magasin se choisit une seule fois à l'installation, avec une confirmation.",
  "versions": [
   {
    "version": "0.2.84",
