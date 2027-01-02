@@ -1,8 +1,8 @@
 {
- "version": "0.2.83",
- "file": "kayn-superette-0.2.83.zip",
- "sha256": "91810f69e726940bc30d8cb4bc7497529a1c2b0eb1c0a7162f548157b4018883",
- "size": 1105140,
- "date": "2027-01-02T07:25:14.584Z",
- "notes": "Pourquoi cette mise à jour : l'import depuis un autre logiciel fait maintenant une copie exacte du fichier du client — chaque ligne devient un produit avec le même nom, les mêmes codes, le même prix et le même stock (plus aucune fusion par le nom ni stock additionné) ; réimporter le même fichier met à jour sans doublon."
+ "version": "0.2.84",
+ "file": "kayn-superette-0.2.84.zip",
+ "sha256": "af10cdff690829a53eb9b5fe8829d5fc54cd5e193b90dfd399b886b3a0c6d986",
+ "size": 1105876,
+ "date": "2027-01-02T08:35:14.759Z",
+ "notes": "Pourquoi cette mise à jour : l'import d'un autre logiciel reprend maintenant tous les codes-barres quand ils sont sur plusieurs colonnes (codebarre1, codebarre2… comme SoukManager), le seuil d'alerte devient le stock minimum, et une ligne sans nom mais avec un code, un prix ou un stock est gardée."
 }
